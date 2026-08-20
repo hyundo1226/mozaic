@@ -6,8 +6,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Kanban Todo",
-  description: "Kanban board application",
+  title: "영상 익명화 스튜디오",
+  description: "영상에 모자이크·음성 변조·자막을 한 번에 입혀 내려받는 도구",
 };
 
 export default function RootLayout({

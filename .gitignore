@@ -36,6 +36,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 
 # vercel
@@ -53,3 +54,6 @@ next-env.d.ts
 
 # agent
 .agents/
+
+# 업로드 원본과 처리 결과
+/storage
